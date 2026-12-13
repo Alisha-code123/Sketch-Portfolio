@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="preload" as="image" href="/textures/paper-texture.webp" type="image/webp" fetchpriority="high" crossorigin="anonymous">
+  <link rel="icon" type="image/png" href="/favico.png" />
+  <link rel="apple-touch-icon" href="/favico.png" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#fafafa" />
+
+  <!-- SEO Meta Tags -->
+  <title>Alisha Kumari's Portfolio | MERN Stack Developer</title>
+  <meta name="description"
+    content="Interactive hand-drawn 3D portfolio of Alisha Kumari — MERN Stack Developer building full-stack web applications with React.js, Node.js, Express.js and MongoDB." />
+  <meta name="author" content="Alisha Kumari" />
+  <meta name="keywords"
+    content="Alisha Kumari, MERN stack developer, full stack developer, React developer, Node.js, Express.js, MongoDB, portfolio, Employee Management System, AI Resume Builder, Canteen Management System" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph (Facebook, LinkedIn, Discord) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Alisha Kumari's Portfolio — MERN Stack Developer" />
+  <meta property="og:description"
+    content="Walk through a hand-drawn 3D corridor to explore Alisha's projects, internship and skills." />
+  <meta property="og:site_name" content="Alisha Kumari's Portfolio" />
+  <meta property="og:image" content="/og-image.webp" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="en_US" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Alisha Kumari's Portfolio — MERN Stack Developer" />
+  <meta name="twitter:description"
+    content="Walk through a hand-drawn 3D corridor to explore Alisha's projects, internship and skills." />
+  <meta name="twitter:image" content="/og-image.webp" />
+
+  <!-- Google Fonts: Hand-drawn + Primary -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=Gloria+Hallelujah&family=Inter:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Preload bazowych tekstur używanych w preloaderze -->
+
+  <style>
+    /* Absolute SEO text hiding - completely accessible to Googlebot, invisible to users */
+    .sr-only-seo {
+      position: absolute !important;
+      width: 1px !important;
+      height: 1px !important;
+      padding: 0 !important;
+      margin: -1px !important;
+      overflow: hidden !important;
+      clip: rect(0, 0, 0, 0) !important;
+      white-space: nowrap !important;
+      border: 0 !important;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- SEO Fallback for WebGL SPAs (2026 Crawl Optimization) -->
+  <div id="seo-content" class="sr-only-seo">
+    <header>
+      <h1>Alisha Kumari | MERN Stack Developer Portfolio</h1>
+      <p>Interactive, hand-drawn 3D portfolio of a MERN Stack Developer.</p>
+    </header>
+    <nav aria-label="Main Navigation">
+      <ul>
+        <li><a href="/">Home (The Corridor)</a></li>
+        <li><a href="/gallery">Projects</a></li>
+        <li><a href="/studio">The Studio</a></li>
+        <li><a href="/about">About Me</a></li>
+        <li><a href="/contact">Contact</a></li>
+      </ul>
+    </nav>
+    <main>
+      <article id="about-me">
+        <h2>About Alisha</h2>
+        <p>Results-driven MERN Stack Developer with strong experience in JavaScript, React.js, Node.js, Express.js and MongoDB. Skilled in developing scalable RESTful APIs, implementing authentication and building responsive full-stack web applications. B.Tech at Synergy Institute of Engineering &amp; Technology, Dhenkanal (2022–2026); DAV Public School, Jagannath (2020–2022).</p>
+        <h3>Skills</h3>
+        <ul>
+          <li>Frontend: React.js, HTML5, CSS3, JavaScript, Tailwind CSS</li>
+          <li>Backend: Node.js, Express.js</li>
+          <li>Database: MongoDB</li>
+          <li>Tools: Git, GitHub, VS Code, Postman</li>
+          <li>Concepts: REST APIs, CRUD, JWT Authentication</li>
+        </ul>
+        <h3>Experience</h3>
+        <p>Web Development Intern, Infotact Solutions, Remote (Feb 2026 – May 2026): developed responsive web applications using full stack technologies, integrated frontend interfaces with backend APIs, improved application performance and UI responsiveness, and collaborated with the development team on live projects.</p>
+        <h3>Strengths</h3>
+        <p>Problem Solving, Teamwork, Quick Learner, Full Stack Development.</p>
+      </article>
+      <article id="gallery-projects">
+        <h2>Projects</h2>
+        <section><h3>Employee Management System (EMS)</h3><p>Full-stack app with MongoDB, Express.js, React.js and Node.js: employee record management, attendance tracking, role-based authentication, dashboard analytics and CRUD operations.</p></section>
+        <section><h3>AI Resume Builder</h3><p>AI-powered resume builder using the MERN stack: resume creation and editing, AI-generated job descriptions and summaries, secure authentication, responsive UI and PDF export.</p></section>
+        <section><h3>Canteen Management System</h3><p>Full-stack canteen system that digitizes food ordering: secure authentication, dynamic menu management, real-time order processing, order status tracking and an admin dashboard.</p></section>
+      </article>
+      <article id="contact-room">
+        <h2>Contact</h2>
+        <p>Email: <a href="mailto:alishakumari72024@gmail.com">alishakumari72024@gmail.com</a> · <a href="https://github.com/Alisha-code123">GitHub</a> · <a href="https://www.linkedin.com/in/alisha-kumari">LinkedIn</a> · <a href="https://my-protfolio-alisha.vercel.app">Portfolio</a></p>
+      </article>
+    </main>
+  </div>
+
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+
+</html>
